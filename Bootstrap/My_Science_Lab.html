@@ -1,0 +1,83 @@
+<!Doctype html>
+<html lang="en">
+    <head>
+        <title>My Science Lab</title>
+
+    <meta charset="utf-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/css/bootstrap.min.css">
+    
+    <style>
+
+        body {
+            background-color: #f4fff4; 
+            font-family: Ariel, sans-serif;
+        }
+
+        jumbotron{
+            background-color: #e6f9ec;
+            border-left:6px solid #FF5A43;
+        }
+
+        jumbotron h1 {
+            color:#FF5A43;
+        }
+
+        section-title {
+            color: #FF5A43;
+            margin-top: 30px;
+            margin-bottom:15px;
+        }
+        
+        p {
+            font-weight: bold; 
+            margin-bottom: 5px;
+        }
+    </style>
+    </head>
+    <body>
+
+        <!--Topic 1: Jumbotron-->
+        <div class=""jumbotron jumbotron-fluid>
+            <div class="container">
+                <h1>My Science Lab</h1>
+                <p class="lead">Welcome to the lab! Here are the experiments running, the discoveries made, and how far each research project has come.</p>
+                
+                <!--Topic2 Buttons-->
+
+                <button class="btn btn-primary">Chemistrey</button>
+
+                <button class="btn btn-success">Biology</button>
+
+                <button class="btn btn-warning">Physics</button>
+
+                <button class="btn btn-danger">Astronomy</button>
+
+            </div>
+        </div>
+
+        <div class="container">
+
+            <!--Topic3 Badges-->
+            <h2 class="section-title">Experiments Completed<spanclass=badge badge-danger>4</spanclass></h2>
+
+            <p>Chemistrey <span class= badge badge-primary>7 experiments</span></p>
+
+            <p>Biology <span class=badge badge-success>5 experiments</span></p>
+
+            <p>Physics<span class=badge badge-warning>3 experiments</span></p>
+
+            <p>Astronomy<span class=badge badge-danger>4 experiments</span></p>
+
+            <!--Topic4: Progress Bars-->
+            <h2 class="section-title">Research Progress</h2>
+            <p>Chemistrey</p>
+            <div class="progress mb-3">
+                <div class="progress-bar-bg-primary" style-"width: 85%">85%</div>
+            </div>
+        </div>
+
+    </body>
+</html>
